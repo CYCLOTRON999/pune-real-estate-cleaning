@@ -2,7 +2,11 @@
 
 Can the asking price of a property be checked against its listed area and rate per square foot? I used Python and pandas to clean a 99acres export, compare listings and flag records that need a closer look.
 
-[Raw sample](data/demo.csv) · [Cleaned sample](data/demo_cleaned.csv) · [Notebook](Pune_Data_Cleaning.ipynb) · [Validation report](reports/validation-report.md) · [Full findings](reports/findings.md)
+**[View the original working notebook](data_cleaning/Pune_Data_Cleaning.ipynb)** · [Run the sample notebook](Pune_Data_Cleaning.ipynb)
+
+The original notebook shows all 209 cells from the full analysis, including the exploratory steps, summary tables and 31 charts. I removed saved previews of individual records and replaced local file paths. The original requires the private 1,826-row export. The sample notebook runs with the included CSV and adds validation checks.
+
+[Raw sample](data/demo.csv) · [Cleaned sample](data/demo_cleaned.csv) · [Validation report](reports/validation-report.md) · [Full findings](reports/findings.md)
 
 **Compare the two CSVs using `record_id`.** The public sample starts with 42 real, redacted rows. After setting aside two project summaries, the cleaned file contains 40 listings. Try `ROW-0523` to see why a price was flagged and retained.
 
@@ -70,7 +74,7 @@ These modules come with Python.
 - `pathlib` and `tempfile` manage file paths and temporary storage.
 - `urllib.parse`, `subprocess`, `sys` and `time` help the collection script build links, run AppleScript, read command-line arguments and wait for pages to load.
 
-## Run the notebook
+## Run the sample notebook
 
 The notebook opens the 42-row sample and runs offline after setup. Contact details, original listing IDs, links, full descriptions and exact map coordinates stay private.
 
