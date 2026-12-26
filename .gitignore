@@ -1,0 +1,30 @@
+# Private inputs and generated results
+*.csv
+!data/demo.csv
+!data/demo_cleaned.csv
+*.csv.*
+*.xlsx
+*.parquet
+*.html
+*.json
+*.zip
+*.tmp
+outputs/
+private/
+pune_pages/
+pune_categories/
+*.ipynb
+!Pune_Data_Cleaning.ipynb
+
+# Local tools and settings
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.env
+.env.*
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

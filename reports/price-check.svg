@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 260" width="920" height="260" role="img" aria-labelledby="title desc">
+  <title id="title">How closely did asking prices match the listed area times the rate?</title>
+  <desc id="desc">Of 955 Pune listings with comparable figures, 823 were within five percent and 132 differed by more than five percent. 122 listings were outside the comparison.</desc>
+  <rect width="920" height="260" rx="16" fill="#102e3a"/>
+  <g font-family="Arial, Helvetica, sans-serif" fill="#f8fffb">
+    <text x="36" y="40" font-size="15" fill="#91d6cc" font-weight="bold" letter-spacing="2">PUNE  /  PRICE CHECK</text>
+    <text x="884" y="40" font-size="16" text-anchor="end" fill="#d6e8eb">955 comparable listings</text>
+    <text x="36" y="88" font-size="30" font-weight="bold">Asking price vs. area × rate per sq ft</text>
+    <rect x="36" y="114" width="848" height="25" rx="5" fill="#f9b96c"/>
+    <path d="M41 114 H766.79 V139 H41 Q36 139 36 134 V119 Q36 114 41 114Z" fill="#70d5bc"/>
+    <path d="M766.79 114 V139" stroke="#102e3a" stroke-width="4"/>
+    <g font-size="20" font-weight="bold">
+      <text x="36" y="177" fill="#86e7cc">823 within 5%</text>
+      <text x="884" y="177" fill="#ffca87" text-anchor="end">132 above 5% difference (13.8%)</text>
+    </g>
+    <path d="M36 201H884" stroke="#42606b"/>
+    <text x="36" y="233" font-size="17" fill="#d6e8eb">122 other listings did not meet the comparison rules.</text>
+  </g>
+</svg>
