@@ -1,6 +1,6 @@
 # How the cleaning was checked
 
-[Raw sample](../data/demo.csv) · [Cleaned sample](../data/demo_cleaned.csv) · [Notebook](../Pune_Data_Cleaning.ipynb)
+[Raw sample](../data/demo.csv) · [Cleaned sample](../data/demo_cleaned.csv) · [Notebook](../data_cleaning/Pune_Data_Cleaning_Demo.ipynb)
 
 The sample contains 40 listings and two project summaries. All 40 property listings appear once in the cleaned sample. Both project summaries are set aside. The full study covers 1,077 listings and 749 project summaries. Its totals are included for context. Only the sample can be rerun from this repository.
 
@@ -56,4 +56,4 @@ This test measures how well the method recovers a known score. The score weights
 
 ## Reproduce the checks
 
-Run all cells in the [notebook](../Pune_Data_Cleaning.ipynb). The last cell checks every row and column against the published cleaned sample. The local review file gives the reasons for each flag. The group test runs only on observed scores and leaves the original values unchanged.
+Run all cells in the [notebook](../data_cleaning/Pune_Data_Cleaning_Demo.ipynb). The last cell checks every row and column against the published cleaned sample. The local review file gives the reasons for each flag. The group test runs only on observed scores and leaves the original values unchanged.

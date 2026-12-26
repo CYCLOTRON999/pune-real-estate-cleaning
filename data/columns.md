@@ -37,4 +37,4 @@ The [public comparison file](demo_cleaned.csv) has 32 columns. It replaces the c
 | `USP_Score` | Points for selected selling points such as a park view or corner location. |
 | `Open_Sides` | Number of sides described as open, or Not Specified. |
 
-The [notebook](../Pune_Data_Cleaning.ipynb) includes the point values. The scores describe listing features and have no monetary unit.
+The [notebook](../data_cleaning/Pune_Data_Cleaning_Demo.ipynb) includes the point values. The scores describe listing features and have no monetary unit.

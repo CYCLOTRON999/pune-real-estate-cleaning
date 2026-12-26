@@ -14,8 +14,8 @@ private/
 pune_pages/
 pune_categories/
 *.ipynb
-!/Pune_Data_Cleaning.ipynb
-!/data_cleaning/Pune_Data_Cleaning.ipynb
+!/data_cleaning/Pune_Data_Cleaning_Demo.ipynb
+!/data_cleaning/Pune_Data_Cleaning_Original.ipynb
 
 # Local tools and settings
 .venv/

@@ -1,6 +1,6 @@
 # Findings from the original Pune listings
 
-These figures come from the original run on 1,826 records. The full export stays private. The [public notebook](../Pune_Data_Cleaning.ipynb) uses [42 redacted records](../data/demo.csv) to demonstrate the steps. Of the 40 property listings in that sample, 34 met the price comparison rules and one differed by more than 5%. See the [sample notes](../data/README.md).
+These figures come from the original run on 1,826 records. The full export stays private. The [public notebook](../data_cleaning/Pune_Data_Cleaning_Demo.ipynb) uses [42 redacted records](../data/demo.csv) to demonstrate the steps. Of the 40 property listings in that sample, 34 met the price comparison rules and one differed by more than 5%. See the [sample notes](../data/README.md).
 
 The [validation report](validation-report.md) compares the checks on the public sample with the full study.
 

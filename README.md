@@ -2,7 +2,7 @@
 
 Can the asking price of a property be checked against its listed area and rate per square foot? I used Python and pandas to clean a 99acres export, compare listings and flag records that need a closer look.
 
-**[View the original working notebook](data_cleaning/Pune_Data_Cleaning.ipynb)** · [Run the sample notebook](Pune_Data_Cleaning.ipynb)
+**[View the original working notebook](data_cleaning/Pune_Data_Cleaning_Original.ipynb)** · [Run the sample notebook](data_cleaning/Pune_Data_Cleaning_Demo.ipynb)
 
 The original notebook shows all 209 cells from the full analysis, including the exploratory steps, summary tables and 31 charts. I removed saved previews of individual records and replaced local file paths. The original requires the private 1,826-row export. The sample notebook runs with the included CSV and adds validation checks.
 
@@ -84,7 +84,7 @@ From this folder, use Python 3.12 or newer.
 python3 -m venv .venv
 source .venv/bin/activate
 python -m pip install -r requirements.txt
-python -m jupyterlab Pune_Data_Cleaning.ipynb
+python -m jupyterlab data_cleaning/Pune_Data_Cleaning_Demo.ipynb
 ```
 
 On Windows, activate the environment with `.\.venv\Scripts\Activate.ps1` in PowerShell. In VS Code, select the same environment as the notebook kernel.

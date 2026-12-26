@@ -1,6 +1,6 @@
 # Sample of raw Pune listings
 
-[Raw sample](demo.csv) · [Cleaned sample](demo_cleaned.csv) · [See the cleaning notebook](../Pune_Data_Cleaning.ipynb) · [Read the output dictionary](columns.md)
+[Raw sample](demo.csv) · [Cleaned sample](demo_cleaned.csv) · [See the cleaning notebook](../data_cleaning/Pune_Data_Cleaning_Demo.ipynb) · [Read the output dictionary](columns.md)
 
 This sample contains the first 40 property listings and the first two project summaries from the 99acres export, in their original order. It keeps all 225 headers, including the original spelling and capitalization. Gaps in the public row numbers reflect the rows left out. The table below shows a few columns from the first four records.
 
